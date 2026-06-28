@@ -1,0 +1,10 @@
+Package: com.ps.customsecheaders
+Name: Custom Sec Headers
+Version: 1.0.2
+Section: Tweaks
+Architecture: iphoneos-arm
+Maintainer: PoomSmart
+Author: PoomSmart
+Description: Custom Sec-Fetch headers rules for Polyfills
+ This package ships sec-rules consumed by the Polyfills tweak to add
+ Sec-Fetch-* headers for specific sites.

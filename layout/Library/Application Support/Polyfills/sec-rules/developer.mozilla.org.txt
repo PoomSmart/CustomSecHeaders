@@ -1,0 +1,4 @@
+[.mdnplay.dev]
+dest=iframe
+mode=navigate
+site=cross-site

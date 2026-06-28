@@ -1,0 +1,4 @@
+[mangadex.org]
+dest=document
+mode=navigate
+site=none
